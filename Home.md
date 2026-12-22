@@ -1,1 +1,1 @@
-Welcome to the genesis_control wiki!
+See the [Genesis Control README](https://github.com/KirillHit/genesis_control#readme) for installation instructions and available environments.
